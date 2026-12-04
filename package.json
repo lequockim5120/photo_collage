@@ -1,0 +1,25 @@
+{
+  "name": "photo_collage",
+  "version": "1.0.0",
+  "description": "A tool to combine multiple photos into a single frame",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lequockim5120/photo_collage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lequockim5120/photo_collage/issues"
+  },
+  "homepage": "https://github.com/lequockim5120/photo_collage#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
